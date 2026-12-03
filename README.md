@@ -1,7 +1,7 @@
 # Keshav M.
 
-School student in India. I build **local-first software** — tools that keep
-working when the network, the vendor, or the cloud account does not.
+I build **local-first software** — tools that keep working when the network, the
+vendor, or the cloud account does not.
 
 Every project below has the same constraint: **your data stays on your machine**,
 and any AI is one you bring your own key for.
